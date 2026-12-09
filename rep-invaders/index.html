@@ -760,7 +760,7 @@ document.getElementById('shareBtn').addEventListener('click',doShare);
 document.getElementById('saveBtn').addEventListener('click',()=>{Audio.init();UI.open(Online.user?'nick':'auth',{tab:'join',intro:'Join or sign in to save your score to the Top 10.'});});
 
 /* ================= ONLINE: sign-in + leaderboard (Supabase) ================= */
-const SB_URL='https://nkkhbtrrytctpfwjenrz.supabase.co',SB_KEY='sb_publishable_1bZLkfdxFTM4w3SWqPklDw_l3leLxxl';
+const SB_URL='https://ykhrfyodjlccxytkjfvm.supabase.co',SB_KEY='sb_publishable_bhXtIIz0IBX7HoqDyrYS4w_WYC6aIj3';
 const Online=(()=>{
   let sb=null;const st={user:null,me:null,fns:[],tally:null};
   try{if(window.supabase&&window.supabase.createClient)sb=window.supabase.createClient(SB_URL,SB_KEY,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true,storageKey:'nl-rep-invaders-auth'}});}catch(e){sb=null;}
